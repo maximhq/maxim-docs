@@ -1655,6 +1655,46 @@
         {
             "source": "/user-feedback",
             "destination": "/tracing/tracing-via-sdk/user-feedback"
+        },
+        {
+            "source": "/release-notes/July 2025/human-annotation-revamp",
+            "destination": "/release-notes/July-2025/human-annotation-revamp"
+        },
+        {
+            "source": "/release-notes/Aug 2025/new-providers-open-router-cerebras",
+            "destination": "/release-notes/Aug-2025/new-providers-open-router-cerebras"
+        },
+        {
+            "source": "/release-notes/Sep 2025/environment-management",
+            "destination": "/release-notes/Sep-2025/environment-management"
+        },
+        {
+            "source": "/release-notes/Oct 2025/retroactive-evals",
+            "destination": "/release-notes/Oct-2025/retroactive-evals"
+        },
+        {
+            "source": "/tracing/export-data",
+            "destination": "/tracing/exports"
+        },
+        {
+            "source": "/settings/workspace-members-and-roles",
+            "destination": "/settings/members-and-roles"
+        },
+        {
+            "source": "/sdk/upgrading-to-v3",
+            "destination": "/sdk/python/upgrading-to-v3"
+        },
+        {
+            "source": "/sdk/observability/python/upgrading-to-v3",
+            "destination": "/sdk/python/upgrading-to-v3"
+        },
+        {
+            "source": "/maximcli",
+            "destination": "/cicd/maxim-cli"
+        },
+        {
+            "source": "/observability/data-connectors",
+            "destination": "/tracing/opentelemetry/forwarding-via-data-connectors"
         }
     ],
     "footer": {
